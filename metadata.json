@@ -1,0 +1,7 @@
+{
+  "name": "Healthy Minds Voice Concierge",
+  "description": "A sophisticated human-sounding AI voice agent for Healthy Minds Dubai, providing expert nutritional guidance, meal plan information, and chef-crafted wellness advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
